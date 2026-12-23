@@ -1,0 +1,30 @@
+@import '../renderer/src/styles/globals.css';
+@source '../renderer/src/components';
+@source './';
+
+body {
+  overscroll-behavior: none;
+  -webkit-text-size-adjust: 100%;
+}
+
+.phone {
+  position: fixed;
+  inset-inline: 0;
+  top: var(--phone-offset, 0px);
+  height: var(--phone-height, 100dvh);
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+  overflow-wrap: anywhere;
+}
+
+[data-slot='alert-dialog-footer'] button {
+  min-height: 44px;
+}
+
+@media (max-width: 359px) {
+  [data-slot='alert-dialog-footer'] {
+    flex-wrap: wrap;
+  }
+}

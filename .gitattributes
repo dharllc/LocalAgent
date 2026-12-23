@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Development files excluded from the public source snapshot (scripts/publish.sh).
+release-notes export-ignore
+.github export-ignore
+docs/maintainers export-ignore

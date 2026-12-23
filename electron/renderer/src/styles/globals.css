@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import './theme.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * The scale every surface uses. Spacing is Tailwind's 4px grid (p-1 = 4px).
+ *
+ *   text-xs    11/16  captions, group labels, counts
+ *   text-sm    13/18  the interface: buttons, menus, lists, fields
+ *   text-base  14/22  reading: the transcript and the changelog
+ *   text-lg    16/24  headings in content
+ *   text-xl    20/28  page and empty-state titles
+ *   text-2xl   26/32  the changelog's versions
+ *
+ * Code is --font-mono at 12.5px (text-mono). Radii: 4 (sm), 6 (md, controls), 8 (lg, cards and
+ * menus), 12 (xl, the composer and dialogs).
+ */
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 11px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 18px;
+  --text-base: 14px;
+  --text-base--line-height: 22px;
+  --text-lg: 16px;
+  --text-lg--line-height: 24px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 26px;
+  --text-2xl--line-height: 32px;
+  --text-mono: 12.5px;
+  --text-mono--line-height: 19px;
+
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  --shadow-xs: 0 1px 1px var(--shadow-color);
+  --shadow-sm: 0 1px 2px var(--shadow-color);
+  --shadow-md: 0 4px 14px -2px var(--shadow-color), 0 1px 3px var(--shadow-color);
+  --shadow-lg: 0 12px 32px -6px var(--shadow-color), 0 2px 6px var(--shadow-color);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-destructive-subtle: var(--destructive-subtle);
+  --color-success: var(--success);
+  --color-success-subtle: var(--success-subtle);
+  --color-warning: var(--warning);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-info: var(--info);
+  --color-info-subtle: var(--info-subtle);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-bubble: var(--bubble);
+  --color-bubble-foreground: var(--bubble-foreground);
+  --color-code: var(--code);
+  --color-code-foreground: var(--code-foreground);
+  --color-syntax-keyword: var(--syntax-keyword);
+  --color-syntax-string: var(--syntax-string);
+  --color-syntax-number: var(--syntax-number);
+  --color-syntax-comment: var(--syntax-comment);
+  --color-syntax-property: var(--syntax-property);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-chart-grid: var(--chart-grid);
+  --color-chart-axis: var(--chart-axis);
+  --color-knob: var(--knob);
+  --color-scrim: var(--scrim);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-background font-sans text-sm text-foreground antialiased;
+    overflow: hidden;
+    cursor: default;
+  }
+  /* One focus ring for anything that takes the keyboard and draws no ring of its own. */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 1px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--primary) 28%, transparent);
+  }
+  ::placeholder {
+    color: var(--muted-foreground);
+    opacity: 1;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* Chrome is not selectable; what the user and the model wrote is. */
+  .chrome {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  /* The small heading of a group in a list, a pane or a menu: "Today", "Session", "Unavailable". */
+  .group-label {
+    @apply text-xs font-semibold text-muted-foreground;
+  }
+
+  /* Rendered Markdown: the transcript, the HTML text view and the changelog. */
+  .markdown {
+    @apply text-base;
+    overflow-wrap: anywhere;
+  }
+  .markdown > * + * {
+    margin-top: 12px;
+  }
+  .markdown :is(h1, h2, h3, h4, h5, h6) {
+    @apply font-semibold tracking-tight;
+    margin-top: 20px;
+  }
+  .markdown > :first-child {
+    margin-top: 0;
+  }
+  .markdown h1 {
+    @apply text-xl;
+  }
+  .markdown h2 {
+    @apply text-lg;
+  }
+  .markdown :is(h3, h4, h5, h6) {
+    @apply text-base;
+  }
+  .markdown blockquote {
+    @apply border-l-2 border-input pl-3 text-muted-foreground;
+  }
+  .markdown blockquote > * + *,
+  .markdown li > div > * + * {
+    margin-top: 8px;
+  }
+  .markdown hr {
+    @apply border-border;
+  }
+  .markdown :not(pre) > code {
+    @apply rounded-sm bg-muted px-1 py-px font-mono text-mono;
+  }
+  /* In a card of a pane that has its own title (a skill's instructions in Settings): the
+     same blocks a step smaller, so the document's headings stay under the pane's. */
+  .markdown.compact {
+    @apply text-sm;
+  }
+  .markdown.compact h1 {
+    @apply text-lg;
+  }
+  .markdown.compact h2 {
+    @apply text-base;
+  }
+  .markdown.compact :is(h3, h4, h5, h6) {
+    @apply text-sm;
+  }
+}

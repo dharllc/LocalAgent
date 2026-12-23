@@ -1,0 +1,50 @@
+# Scratch: gallery screenshots and coding agents' working files
+.context/
+
+# macOS
+.DS_Store
+
+# Xcode / SwiftPM
+build/
+DerivedData/
+.build/
+.build-*/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+*.xcresult
+
+# Distribution artifacts
+*.dmg
+*.app
+*.dSYM/
+
+# Models and local data must never be committed
+*.gguf
+*.safetensors
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+# Except the small random models the reference tests run, with the reference's answers
+# (a few megabytes; docs/spec/inference.md).
+!core/Tests/InferenceTests/Fixtures/**/*.safetensors
+
+# Secrets
+.env
+.env.*
+
+# Coverage profiles
+*.profraw
+
+# Python bytecode, which holds the path of the Mac that compiled it
+__pycache__/
+
+# Electron development dependencies, and the bridge's Xcode project, which XcodeGen
+# generates from electron/project.yml
+node_modules/
+ElectronBridge.xcodeproj/
+
+# What the removed SwiftUI edition generated, which a checkout from before 0.23.0 may still
+# hold (make clean removes it)
+swiftui-appkit/LocalAgent.xcodeproj/
+swiftui-appkit/App/Info.plist

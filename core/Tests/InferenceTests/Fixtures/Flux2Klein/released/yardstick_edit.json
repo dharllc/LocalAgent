@@ -1,0 +1,462 @@
+{
+ "again": {
+  "prompt_embeds": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 16320.0
+  },
+  "reference_tokens": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.875
+  },
+  "noise": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.6875
+  },
+  "velocity_0": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 6.59375
+  },
+  "latents_0": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.5625
+  },
+  "velocity_1": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 6.59375
+  },
+  "latents_1": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.34375
+  },
+  "velocity_2": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 7.03125
+  },
+  "latents_2": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 3.84375
+  },
+  "velocity_3": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 6.375
+  },
+  "latents_3": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 6.1875
+  },
+  "decoded": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 1.2265625
+  },
+  "image": {
+   "psnr": 999.0,
+   "worst_level": 0.0,
+   "mean_level": 0.0,
+   "share_differing": 0.0
+  }
+ },
+ "direct": {
+  "prompt_embeds": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 16320.0
+  },
+  "reference_tokens": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.875
+  },
+  "noise": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.6875
+  },
+  "velocity_0": {
+   "largest": 0.546875,
+   "mean": 0.011133310649848127,
+   "relative": 0.016677960876819897,
+   "share_differing": 0.8312664031982422,
+   "span": 6.59375
+  },
+  "latents_0": {
+   "largest": 0.015625,
+   "mean": 0.0003635458560893312,
+   "relative": 0.0013177968878183832,
+   "share_differing": 0.17290496826171875,
+   "span": 4.5625
+  },
+  "velocity_1": {
+   "largest": 1.54296875,
+   "mean": 0.016036628524346952,
+   "relative": 0.03129198033485439,
+   "share_differing": 0.8709068298339844,
+   "span": 6.59375
+  },
+  "latents_1": {
+   "largest": 0.09375,
+   "mean": 0.0011849049005832057,
+   "relative": 0.0029624342083393955,
+   "share_differing": 0.36031150817871094,
+   "span": 4.34375
+  },
+  "velocity_2": {
+   "largest": 4.484375,
+   "mean": 0.023566761706149464,
+   "relative": 0.054085192393424575,
+   "share_differing": 0.8851127624511719,
+   "span": 7.03125
+  },
+  "latents_2": {
+   "largest": 0.6484375,
+   "mean": 0.0038582024426432326,
+   "relative": 0.01101958266528373,
+   "share_differing": 0.6071300506591797,
+   "span": 3.84375
+  },
+  "velocity_3": {
+   "largest": 3.949462890625,
+   "mean": 0.029455161937146812,
+   "relative": 0.07057918159817378,
+   "share_differing": 0.8994274139404297,
+   "span": 6.375
+  },
+  "latents_3": {
+   "largest": 3.3046875,
+   "mean": 0.0241553412124631,
+   "relative": 0.06806979809909933,
+   "share_differing": 0.8560657501220703,
+   "span": 6.1875
+  },
+  "decoded": {
+   "largest": 1.44921875,
+   "mean": 0.008416675176704302,
+   "relative": 0.05526598915496603,
+   "share_differing": 0.8088458379109701,
+   "span": 1.2265625
+  },
+  "image": {
+   "psnr": 37.70159899792021,
+   "worst_level": 185.0,
+   "mean_level": 1.0736840565999348,
+   "share_differing": 0.49072424570719403
+  }
+ },
+ "checkpoint-epsilon": {
+  "prompt_embeds": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 16320.0
+  },
+  "reference_tokens": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.875
+  },
+  "noise": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.6875
+  },
+  "velocity_0": {
+   "largest": 0.28125,
+   "mean": 0.008747414561391054,
+   "relative": 0.012372938296562393,
+   "share_differing": 0.8029861450195312,
+   "span": 6.59375
+  },
+  "latents_0": {
+   "largest": 0.015625,
+   "mean": 0.0002857163844964816,
+   "relative": 0.0011609264132064335,
+   "share_differing": 0.14706039428710938,
+   "span": 4.5625
+  },
+  "velocity_1": {
+   "largest": 0.5625,
+   "mean": 0.012429130831705493,
+   "relative": 0.0187354205844636,
+   "share_differing": 0.8582611083984375,
+   "span": 6.59375
+  },
+  "latents_1": {
+   "largest": 0.03515625,
+   "mean": 0.0009320629069407005,
+   "relative": 0.002320215168162679,
+   "share_differing": 0.32673072814941406,
+   "span": 4.34375
+  },
+  "velocity_2": {
+   "largest": 1.25,
+   "mean": 0.014645317602401065,
+   "relative": 0.022540713212190523,
+   "share_differing": 0.8663101196289062,
+   "span": 7.03125
+  },
+  "latents_2": {
+   "largest": 0.171875,
+   "mean": 0.0025311474528280087,
+   "relative": 0.005283930233154729,
+   "share_differing": 0.5617389678955078,
+   "span": 3.84375
+  },
+  "velocity_3": {
+   "largest": 1.66796875,
+   "mean": 0.018923712699209005,
+   "relative": 0.03095585450859611,
+   "share_differing": 0.8861618041992188,
+   "span": 6.375
+  },
+  "latents_3": {
+   "largest": 1.3125,
+   "mean": 0.015242911875247955,
+   "relative": 0.028356326571621696,
+   "share_differing": 0.8365325927734375,
+   "span": 6.1875
+  },
+  "decoded": {
+   "largest": 1.09765625,
+   "mean": 0.005815741125843488,
+   "relative": 0.029408746642970454,
+   "share_differing": 0.7956151962280273,
+   "span": 1.2265625
+  },
+  "image": {
+   "psnr": 43.00961684532717,
+   "worst_level": 140.0,
+   "mean_level": 0.7426595687866211,
+   "share_differing": 0.4446900685628255
+  }
+ },
+ "direct-checkpoint-epsilon": {
+  "prompt_embeds": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 16320.0
+  },
+  "reference_tokens": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.875
+  },
+  "noise": {
+   "largest": 0.0,
+   "mean": 0.0,
+   "relative": 0.0,
+   "share_differing": 0.0,
+   "span": 4.6875
+  },
+  "velocity_0": {
+   "largest": 0.328125,
+   "mean": 0.01061772426103147,
+   "relative": 0.015307542006913803,
+   "share_differing": 0.8268413543701172,
+   "span": 6.59375
+  },
+  "latents_0": {
+   "largest": 0.015625,
+   "mean": 0.0003477719683360192,
+   "relative": 0.0012850714922271027,
+   "share_differing": 0.1677837371826172,
+   "span": 4.5625
+  },
+  "velocity_1": {
+   "largest": 1.08984375,
+   "mean": 0.01492547833458957,
+   "relative": 0.024925599829008282,
+   "share_differing": 0.8724288940429688,
+   "span": 6.59375
+  },
+  "latents_1": {
+   "largest": 0.06640625,
+   "mean": 0.0011179083412571345,
+   "relative": 0.0026794915759628677,
+   "share_differing": 0.35797119140625,
+   "span": 4.34375
+  },
+  "velocity_2": {
+   "largest": 2.1484375,
+   "mean": 0.02112357809002674,
+   "relative": 0.03772229676093623,
+   "share_differing": 0.888031005859375,
+   "span": 7.03125
+  },
+  "latents_2": {
+   "largest": 0.302734375,
+   "mean": 0.0035080303860013373,
+   "relative": 0.007990726008110212,
+   "share_differing": 0.6128883361816406,
+   "span": 3.84375
+  },
+  "velocity_3": {
+   "largest": 4.26171875,
+   "mean": 0.028833146022844147,
+   "relative": 0.05751215356111017,
+   "share_differing": 0.9076690673828125,
+   "span": 6.375
+  },
+  "latents_3": {
+   "largest": 3.560546875,
+   "mean": 0.02345526302815415,
+   "relative": 0.05368813276558031,
+   "share_differing": 0.8674526214599609,
+   "span": 6.1875
+  },
+  "decoded": {
+   "largest": 1.0546875,
+   "mean": 0.007517504234177371,
+   "relative": 0.03882415636310674,
+   "share_differing": 0.8293930689493815,
+   "span": 1.2265625
+  },
+  "image": {
+   "psnr": 40.69197154499409,
+   "worst_level": 134.0,
+   "mean_level": 0.9589300155639648,
+   "share_differing": 0.5082499186197916
+  }
+ },
+ "float32": {
+  "prompt_embeds": {
+   "largest": 142.60003662109375,
+   "mean": 0.07083855125934677,
+   "relative": 0.015726611881744203,
+   "share_differing": 0.9999992370605468,
+   "span": 16320.0
+  },
+  "reference_tokens": {
+   "largest": 0.2268800139427185,
+   "mean": 0.019795146005489758,
+   "relative": 0.03667259174937132,
+   "share_differing": 0.9999980926513672,
+   "span": 4.875
+  },
+  "noise": {
+   "largest": 0.014481544494628906,
+   "mean": 0.0011233244839799028,
+   "relative": 0.0016630169356015906,
+   "share_differing": 0.9999771118164062,
+   "span": 4.6875
+  },
+  "velocity_0": {
+   "largest": 3.526047945022583,
+   "mean": 0.05616697887903499,
+   "relative": 0.10123318343295129,
+   "share_differing": 1.0,
+   "span": 6.59375
+  },
+  "latents_0": {
+   "largest": 0.11688399314880371,
+   "mean": 0.002621622919332267,
+   "relative": 0.004371828393200161,
+   "share_differing": 0.9999961853027344,
+   "span": 4.5625
+  },
+  "velocity_1": {
+   "largest": 5.262714266777039,
+   "mean": 0.07713865724081,
+   "relative": 0.13509455921619248,
+   "share_differing": 1.0,
+   "span": 6.59375
+  },
+  "latents_1": {
+   "largest": 0.3498189449310303,
+   "mean": 0.005658547878748185,
+   "relative": 0.010361288903125338,
+   "share_differing": 0.9999980926513672,
+   "span": 4.34375
+  },
+  "velocity_2": {
+   "largest": 4.655820965766907,
+   "mean": 0.09213108737932779,
+   "relative": 0.15924503227154763,
+   "share_differing": 1.0,
+   "span": 7.03125
+  },
+  "latents_2": {
+   "largest": 0.9568101167678833,
+   "mean": 0.015314679593439129,
+   "relative": 0.034008881844067675,
+   "share_differing": 0.9999980926513672,
+   "span": 3.84375
+  },
+  "velocity_3": {
+   "largest": 5.217231750488281,
+   "mean": 0.11146916185397582,
+   "relative": 0.190888617164772,
+   "share_differing": 1.0,
+   "span": 6.375
+  },
+  "latents_3": {
+   "largest": 4.932439804077148,
+   "mean": 0.09351544335828155,
+   "relative": 0.1857703347953776,
+   "share_differing": 0.9999980926513672,
+   "span": 6.1875
+  },
+  "decoded": {
+   "largest": 1.7519621849060059,
+   "mean": 0.028035328800885956,
+   "relative": 0.14956063275547923,
+   "share_differing": 1.0,
+   "span": 1.2265625
+  },
+  "image": {
+   "psnr": 29.145895874141026,
+   "worst_level": 223.0,
+   "mean_level": 3.411280632019043,
+   "share_differing": 0.8512964248657227
+  }
+ }
+}

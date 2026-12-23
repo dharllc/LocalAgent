@@ -1,0 +1,171 @@
+/*
+ * LocalAgent design tokens. Every surface (chat, and later settings and analytics)
+ * reads these and nothing else for colour.
+ *
+ * Values are plain hex so tests/renderer/contrast.test.ts can hold each text and
+ * control pair to WCAG contrast. Add a token here, then add its pair there.
+ *
+ *   :root            light
+ *   .dark            dark
+ *   .dark.anonymous  an anonymous chat window: always dark, with its own tint
+ */
+:root {
+  color-scheme: light;
+
+  /* Surfaces and text */
+  --background: #ffffff;
+  --foreground: #1d1d21;
+  --card: #ffffff;
+  --card-foreground: #1d1d21;
+  --popover: #ffffff;
+  --popover-foreground: #1d1d21;
+  --muted: #f4f4f6;
+  --muted-foreground: #5c5c68;
+  --secondary: #f0f0f3;
+  --secondary-foreground: #1d1d21;
+  /* Hover and selected rows. Not the brand colour: that is --primary. */
+  --accent: #ebebef;
+  --accent-foreground: #1d1d21;
+
+  /* The one accent */
+  --primary: #4a4fd8;
+  --primary-foreground: #ffffff;
+  --ring: #4a4fd8;
+
+  /* Semantic colours: the plain token is text or an icon on a surface, -subtle is its tinted background */
+  --destructive: #c0271f;
+  --destructive-foreground: #ffffff;
+  --destructive-subtle: #fdeceb;
+  --success: #17733b;
+  --success-subtle: #e6f5eb;
+  --warning: #8f4e00;
+  --warning-subtle: #fdf1dc;
+  --info: #1c5bb8;
+  --info-subtle: #e7effc;
+
+  /*
+   * Lines. --border separates regions; --input outlines a control and meets 3:1 on every
+   * surface a control sits on, --accent included (a selected or hovered row).
+   */
+  --border: #e3e3e8;
+  --input: #858591;
+
+  --sidebar: #f6f6f8;
+  --sidebar-foreground: #1d1d21;
+  --sidebar-accent: #e6e6ec;
+  --sidebar-accent-foreground: #1d1d21;
+  --sidebar-border: #e3e3e8;
+
+  /* Transcript */
+  --bubble: #ececfb;
+  --bubble-foreground: #1d1d21;
+  --code: #f5f5f7;
+  --code-foreground: #1d1d21;
+  --syntax-keyword: #9b2393;
+  --syntax-string: #b3261e;
+  --syntax-number: #2a23c4;
+  --syntax-comment: #5d6873;
+  --syntax-property: #0b5c87;
+
+  /*
+   * Charts. One measure takes --chart-1, which is the accent. More series take the
+   * next slots in this order and no other: the order is what keeps neighbours apart
+   * for colour-blind readers (checked for protanopia, deuteranopia and normal vision
+   * against --card in each theme). Slots 3 to 5 are below 3:1 on a light card, so a
+   * chart that uses them labels its marks or sits beside a table of the same numbers.
+   * --chart-grid is a hairline behind the marks; --chart-axis a baseline or a rule.
+   */
+  --chart-1: #4a4fd8;
+  --chart-2: #eb6834;
+  --chart-3: #1baf7a;
+  --chart-4: #eda100;
+  --chart-5: #e87ba4;
+  --chart-grid: #e3e3e8;
+  --chart-axis: #a4a4b0;
+
+  /*
+   * A slider's thumb, white in either theme as on a Mac; its edge is --input. --scrim is
+   * what dims the window behind a dialog, let down to 40%.
+   */
+  --knob: #ffffff;
+  --scrim: #000000;
+
+  --shadow-color: rgb(20 20 30 / 0.12);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: #1a1a1e;
+  --foreground: #ededf0;
+  --card: #222226;
+  --card-foreground: #ededf0;
+  --popover: #26262b;
+  --popover-foreground: #ededf0;
+  --muted: #25252a;
+  --muted-foreground: #a7a7b3;
+  --secondary: #2b2b31;
+  --secondary-foreground: #ededf0;
+  --accent: #313138;
+  --accent-foreground: #ededf0;
+
+  --primary: #9299ff;
+  --primary-foreground: #111118;
+  --ring: #9299ff;
+
+  --destructive: #ff8b80;
+  --destructive-foreground: #1a1a1e;
+  --destructive-subtle: #3b1f1d;
+  --success: #6fcf8e;
+  --success-subtle: #1b2f23;
+  --warning: #f0b35c;
+  --warning-subtle: #33281a;
+  --info: #82b4ff;
+  --info-subtle: #1c2940;
+
+  --border: #33333a;
+  --input: #7a7a87;
+
+  --sidebar: #202024;
+  --sidebar-foreground: #ededf0;
+  --sidebar-accent: #2e2e35;
+  --sidebar-accent-foreground: #ededf0;
+  --sidebar-border: #2e2e35;
+
+  --bubble: #2c2d47;
+  --bubble-foreground: #ededf0;
+  --code: #222226;
+  --code-foreground: #ededf0;
+  --syntax-keyword: #fc7fb6;
+  --syntax-string: #ff8170;
+  --syntax-number: #d9c97c;
+  --syntax-comment: #8f9ba8;
+  --syntax-property: #6bdfc9;
+
+  /* The same hues, each a step chosen for a dark card: not the light values flipped. */
+  --chart-1: #7f86f2;
+  --chart-2: #d95926;
+  --chart-3: #199e70;
+  --chart-4: #c98500;
+  --chart-5: #d55181;
+  --chart-grid: #34343b;
+  --chart-axis: #62626e;
+
+  --knob: #ffffff;
+  --scrim: #000000;
+
+  --shadow-color: rgb(0 0 0 / 0.45);
+}
+
+.dark.anonymous {
+  --background: #1b1922;
+  --card: #24212d;
+  --popover: #282532;
+  --muted: #272430;
+  --secondary: #2e2a3a;
+  --accent: #353143;
+  --border: #37334a;
+  --input: #807b93;
+  --bubble: #33304f;
+  --code: #24212d;
+}

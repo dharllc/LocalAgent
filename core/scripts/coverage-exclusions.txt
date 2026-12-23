@@ -1,0 +1,15 @@
+# Files reported by the coverage gate but not required to be at 100%.
+# One glob per line, relative to the Swift package (core/). Every entry needs a reason.
+# Keep this list short: logic does not belong in excluded files.
+
+# The MLX adapter needs real model weights to run. It is exercised by the opt-in
+# model tests (make test-model), not by the default suite.
+Sources/Inference/MLX/*
+
+# AppKit and WebKit integrations. The packaged tests drive native panels and the
+# isolated viewer. Opening Finder, the pasteboard or system dialogs in unit tests
+# would affect the user's desktop.
+Sources/AppUI/Views/HTMLPageView.swift
+Sources/AppUI/Views/FinderRevealer.swift
+Sources/AppUI/Views/SystemImageExporter.swift
+Sources/AppUI/Views/SystemVideoExporter.swift

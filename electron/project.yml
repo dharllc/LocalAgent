@@ -1,0 +1,55 @@
+# A loadable Node-API module, compiled for the Electron main process: the bridge, the Swift
+# package's AppUI sources (the view models and the native panels), linked to the rest of
+# the package.
+# With it, the command-line tool (localagent-cli), which runs the same package in a process
+# of its own.
+name: ElectronBridge
+options:
+  deploymentTarget:
+    macOS: "27.0"
+packages:
+  LocalAgent:
+    path: ../core
+targets:
+  ElectronBridge:
+    type: library.dynamic
+    platform: macOS
+    sources:
+      - Bridge
+      - ../core/Sources/AppUI
+    dependencies:
+      - package: LocalAgent
+        product: LocalAgentCore
+    settings:
+      base:
+        ARCHS: arm64
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        SWIFT_OBJC_BRIDGING_HEADER: Bridge/NodeModule.h
+        HEADER_SEARCH_PATHS: "$(inherited) $(SRCROOT)/node_modules/node-api-headers/include"
+        # Electron supplies the stable napi_* symbols when it loads the library.
+        OTHER_LDFLAGS: "$(inherited) -undefined dynamic_lookup"
+        DEAD_CODE_STRIPPING: NO
+  # The command-line tool: the entry point in CLI, linked to the package's command-line
+  # module. Packaged beside the app's executable as Contents/MacOS/localagent-cli.
+  localagent-cli:
+    type: tool
+    platform: macOS
+    sources:
+      - CLI
+    dependencies:
+      - package: LocalAgent
+        product: LocalAgentCommandLine
+    settings:
+      base:
+        ARCHS: arm64
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        PRODUCT_NAME: localagent-cli
+        PRODUCT_MODULE_NAME: LocalAgentTool
+schemes:
+  ElectronBridge:
+    build:
+      targets:
+        ElectronBridge: all
+        localagent-cli: all
